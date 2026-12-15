@@ -11,8 +11,8 @@ DSA - data structure and algorithem
 ⁕ Non-linear data structure :- Data elements are not arranged in a single, sequential order is called non-linear data structure.  
 &nbsp;&nbsp;&nbsp;e.g. - trees, graphs 
 
-◯ algo :- it is step by step to solve the problem
-e.g. - searching algo, sorting algo, recursion, dynamic programing  
+◯ algo :- it is step by step to solve the problem  
+&nbsp;&nbsp;&nbsp; e.g. - searching algo, sorting algo, recursion, dynamic programing  
 
 ▢ Time complexity - it is the amount of time an algorithm takes to solve a problem as the input size increases.   
 ▢ Space complexity - it is the amount of extra memory an algorithm uses while solving a problem.   
