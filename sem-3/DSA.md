@@ -6,10 +6,10 @@ DSA - data structure and algorithem
 1. primitive : Built-in types (int, char, float, double, bool)   
 2. non-primitive : Built using primitive types  
 → sub types of non-primitive data structure :    
-⁕ Linear data struture :- Linear data structures store elements in a sequence, one after another, Each element is connected to the next or &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; previous element.   
-&nbsp;&nbsp;&nbsp;&nbsp; e.g. - Array, Linked List, Stack, Queue  
+⁕ Linear data struture :- Linear data structures store elements in a sequence, one after another, Each element is connected to the next or &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; previous element.   
+&nbsp;&nbsp;&nbsp; e.g. - Array, Linked List, Stack, Queue  
 ⁕ Non-linear data structure :- Data elements are not arranged in a single, sequential order is called non-linear data structure.  
-&nbsp;&nbsp;&nbsp;&nbsp;e.g. - trees, graphs 
+&nbsp;&nbsp;&nbsp;e.g. - trees, graphs 
 
 ◯ algo :- it is step by step to solve the problem
 e.g. - searching algo, sorting algo, recursion, dynamic programing  
