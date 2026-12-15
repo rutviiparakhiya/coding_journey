@@ -12,7 +12,7 @@ DSA - data structure and algorithem
 &nbsp;&nbsp;&nbsp;e.g. - trees, graphs 
 
 ◯ algo :- it is step by step to solve the problem  
-&nbsp;&nbsp;&nbsp; e.g. - searching algo, sorting algo, recursion, dynamic programing  
+&nbsp;&nbsp;&nbsp;&nbsp; e.g. - searching algo, sorting algo, recursion, dynamic programing  
 
 ▢ Time complexity - it is the amount of time an algorithm takes to solve a problem as the input size increases.   
 ▢ Space complexity - it is the amount of extra memory an algorithm uses while solving a problem.   
@@ -20,7 +20,7 @@ DSA - data structure and algorithem
 ◯ Array :- An array stores multiple values of the same datatype in continuous memory.    
 &nbsp;&nbsp;&nbsp;&nbsp; → Useful when fast, random access is a priority.  
 
-▢ there are 2 types of array :-
+▢ There are 2 types of array :-
 1. Linear Array (1D Array) - int marks[5] = {80, 85, 90, 75, 95};
 2. Multi-Dimensional Array (2D, 3D, etc.) - int matrix[2][3];
 
