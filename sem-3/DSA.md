@@ -1,25 +1,28 @@
 DSA - data structure and algorithem  
 
+◯ data structure - it is how we store and organize data
+
+▢ There are two types of data structure :   
+1. primitive : Built-in types (int, char, float, double, bool)   
+2. non-primitive : Built using primitive types  
+→ sub types of non-primitive data structure : 
+⁕ Linear data struture :- Linear data structures store elements in a sequence, one after another, Each element is connected to the next or previous element.   
+e.g. - Array, Linked List, Stack, Queue  
+⁕ Non-linear data structure :- Data elements are not arranged in a single, sequential order is called non-linear data structure.  
+e.g. - trees, graphs 
+
+◯ algo :- it is step by step to solve the problem
+e.g. - searching algo, sorting algo, recursion, dynamic programing  
+
 ▢ Time complexity - it is the amount of time an algorithm takes to solve a problem as the input size increases.   
 ▢ Space complexity - it is the amount of extra memory an algorithm uses while solving a problem.   
 
-◯ Data structure : It is the way to organize & store data so it can be accessed, updated, and managed efficiently.   
-&nbsp;&nbsp;&nbsp;&nbsp; → There are two types of data structure :   
-1. primitive : Built-in types (int, char, float, double, bool)   
-2. non-primitive : Built using primitive types   
-
-▢ Linear data struture :- Linear data structures store elements in a sequence, one after another.   
-&nbsp;&nbsp;&nbsp;&nbsp;→ Each element is connected to the next or previous element.    
-e.g. - Array, Linked List, Stack, Queue   
-
-▢ Non-linear data structure :- Data elements are not arranged in a single, sequential order is called non-linear data structure.  
-e.g. - trees, graphs   
-
-◯ Algorithem :- it is a step-by-step procedure to solve a problem or perform a task.    
-e.g. - searching algo, sorting algo, recursion, dynamic programing    
-
 ◯ Array :- An array stores multiple values of the same datatype in continuous memory.    
 &nbsp;&nbsp;&nbsp;&nbsp; → Useful when fast, random access is a priority.  
+
+▢ there are 2 types of array :-
+1. Linear Array (1D Array) - int marks[5] = {80, 85, 90, 75, 95};
+2. Multi-Dimensional Array (2D, 3D, etc.) - int matrix[2][3];
 
 ▢ Array Operations and Methods :     
 1. Accessing Elements - Retrieve the value at a given index.  
@@ -41,31 +44,25 @@ e.g. - searching algo, sorting algo, recursion, dynamic programing
 2. Costly insertions/deletions in middle due to shifts.
 3. Inefficient with dynamic, growing data.
 
-▢ Time complexity : 
-| operation | time complexity |
-| :---------: | :---------------: |
-| access    | O(1)            |
-| Traverse  | O(n)            |
-| insert    | O(n)            |
-| delete    | O(n)            |
-| search    | O(n)            |
-| update    | O(1)            |
-
 ◯ String :- It is a sequence of characters used to represent text, such as a name, a word, a sentence, or a message.  
 
 ▢ Comman string operations : 
-| operation                  | description                           | function/ methods     | typical complexity |
-| :--------------------------: | :-------------------------------------: | :---------------------: | :------------------: |
-| concatination              | Join strings end-to-end               | +, .append()          | O(m+n)             |
-| comperison                 | Check equality or lexicographic order | ==, <, .compare()     | O(n)               |
-| substring extraction       | Extract portion of string             | .substr(pos, len)     | O(len)             |
-| searching                  | Find substring or character           | .find(), .rfind()     | O(n)               |
-| length                     | Get string length                     | .length(), .size()    | O(1)               |
-| append                     | Add string or character at the end    | .append(), +=         | O(1)               |
-| insertion                  | Insert into string at position        | .insert(pos, str)     | O(n)               |
-| replacement                | Replace a part of the string          | .replace(pos,len,str) | O(n)               |
-| Conversion (string to int) | Parse string as integer               | stoi(), stol()        | O(n)               |
-| Conversion (int to string) | Convert integer to string             | to_string()           | O(logn)            |
+| operation                  | description                           | function/ methods     |
+| :--------------------------: | :-------------------------------------: | :---------------------: |
+| concatination              | Join strings end-to-end               | +, .append()          |
+| comperison                 | Check equality or lexicographic order | ==, <, .compare()     |
+| substring extraction       | Extract portion of string             | .substr(pos, len)     |
+| searching                  | Find substring or character           | .find(), .rfind()     |
+| length                     | Get string length                     | .length(), .size()    |
+| append                     | Add string or character at the end    | .append(), +=         |
+| insertion                  | Insert into string at position        | .insert(pos, str)     |
+| replacement                | Replace a part of the string          | .replace(pos,len,str) |
+| Conversion (string to int) | Parse string as integer               | stoi(), stol()        |
+| Conversion (int to string) | Convert integer to string             | to_string()           |
+
+◯ pointer - 
+
+◯ recursion - 
 
 ◯ Linked List - It is a linear and dynamic data structure consisting of nodes, where each node contains data and a reference to the next node.
 &nbsp;&nbsp;&nbsp;&nbsp; → There are 3 types of linked lists : 
@@ -109,3 +106,9 @@ e.g. - searching algo, sorting algo, recursion, dynamic programing
 (a) infix : 
 (b) prefix :
 (c) postfix :
+
+◯ queue - 
+
+◯ tree - 
+
+◯ graph - 
